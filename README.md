@@ -193,8 +193,8 @@ Python                     27 hrs 2 mins         █▓░░░░░░░░�
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Recapit v1.0.0 — Phase 1 MVP](https://github.com/joyson-fernandes/recapit/releases/tag/v1.0.0) in [joyson-fernandes/recapit](https://github.com/joyson-fernandes/recapit)
-2. 🚀 Published release [klip v1.1.0](https://github.com/joyson-fernandes/klip/releases/tag/v1.1.0) in [joyson-fernandes/klip](https://github.com/joyson-fernandes/klip)
+1. ❌ Closed PR [#1](https://github.com/joyson-fernandes/rmm-prom-test/pull/1) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
+2. 🗣 Commented on [#1](https://github.com/joyson-fernandes/rmm-prom-test/pull/1#issuecomment-7380782346) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
 3. ❗ Opened issue [#349](https://github.com/crowdsecurity/helm-charts/issues/349) in [crowdsecurity/helm-charts](https://github.com/crowdsecurity/helm-charts)
 4. 💪 Opened PR [#19](https://github.com/lyonzin/knowledge-rag/pull/19) in [lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag)
 <!--END_SECTION:activity-->
