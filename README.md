@@ -193,10 +193,10 @@ Python                     27 hrs 2 mins         █▓░░░░░░░░�
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#1](https://github.com/joyson-fernandes/rmm-prom-test/pull/1) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
-2. 🗣 Commented on [#1](https://github.com/joyson-fernandes/rmm-prom-test/pull/1#issuecomment-7380782346) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
-3. ❗ Opened issue [#349](https://github.com/crowdsecurity/helm-charts/issues/349) in [crowdsecurity/helm-charts](https://github.com/crowdsecurity/helm-charts)
-4. 💪 Opened PR [#19](https://github.com/lyonzin/knowledge-rag/pull/19) in [lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag)
+1. ❌ Closed PR [#2](https://github.com/joyson-fernandes/rmm-prom-test/pull/2) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
+2. 🗣 Commented on [#2](https://github.com/joyson-fernandes/rmm-prom-test/pull/2#issuecomment-7396162238) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
+3. ❌ Closed PR [#1](https://github.com/joyson-fernandes/rmm-prom-test/pull/1) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
+4. 🗣 Commented on [#1](https://github.com/joyson-fernandes/rmm-prom-test/pull/1#issuecomment-7380782346) in [joyson-fernandes/rmm-prom-test](https://github.com/joyson-fernandes/rmm-prom-test)
 <!--END_SECTION:activity-->
 
 ---
